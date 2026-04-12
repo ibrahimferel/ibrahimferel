@@ -113,7 +113,7 @@ I'm available for freelance work in the following areas:
 
 ---
 
-<div align="center">
+<div align="left">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,100:00B4FF&height=100&section=footer" width="100%"/>
 
