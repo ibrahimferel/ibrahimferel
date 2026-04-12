@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Ibrahim 👋</h1>
+<h1 align="center">Hi there, I'm Ibrahim Ferel 👋</h1>
 
 <p align="center">
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="32" />
@@ -6,14 +6,14 @@
 
 ---
 
-### 🚀 Tentang Saya
+### 🚀 About Me
 
 👨‍💻 Seorang developer yang passionate di dunia teknologi, senang belajar hal baru dan berbagi melalui karya open-source.
 
-- 🌱 Saat ini sedang fokus mengembangkan diri di bidang [sebutkan bidang utama, misal Web Development/Data Science/AI, dsb].
-- 💬 Tertarik diskusi seputar [topik yang diminati, misal JavaScript, Python, Machine Learning, dsb].
-- 📫 Hubungi saya di: [email kamu] | [LinkedIn kamu] | [Twitter kamu, jika ada]
-- 💼 Portofolio: [website pribadi atau link portofolio]
+- 🌱 Saat ini sedang fokus mengembangkan diri di bidang Data Science and Artificial Intelligence
+- 💬 Tertarik diskusi seputar Penerapan artificial intelligence di kehidupan sehari hari terutama dalam masalah bisnis
+- 📫 Hubungi saya di: ferelibrahim01@gmail.com | linkedin/in/ibrahimferel | @ibrahimferel
+- 💼 Portofolio: [Kunjungi Portofolio saya](https://drive.google.com/file/d/1wzYprp0IcCcXSSppD7vOJ2L-W8v9QwoT/view?usp=sharing)
 
 ---
 
