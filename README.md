@@ -1,5 +1,3 @@
-<div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4FF,100:0066FF&height=200&section=header&text=Ibrahim%20Ferel&fontSize=50&fontColor=ffffff&fontAlignY=38" width="100%"/>
 
 ---
@@ -60,18 +58,12 @@ Things I'm actively working toward right now:
 
 ## 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ibrahimferel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4FF&icon_color=0066FF" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimferel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4FF" height="165"/>
-</div>
+<img src="https://github-readme-stats.vercel.app/api?username=ibrahimferel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4FF&icon_color=0066FF" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimferel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4FF" height="165"/>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ibrahimferel&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4FF&fire=0066FF&currStreakLabel=0066FF" width="49%"/>
-</div>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ibrahimferel&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4FF&fire=0066FF&currStreakLabel=0066FF" width="49%"/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimferel&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00B4FF&line=0066FF&point=00B4FF" width="100%"/>
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimferel&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00B4FF&line=0066FF&point=00B4FF" width="100%"/>
 
 ---
 
@@ -79,46 +71,36 @@ Things I'm actively working toward right now:
 
 | Project | Description | Tech | Link |
 |---------|-------------|------|------|
-| Deepfake Sound Detection with Biometric Authentication | Audio deepfake detection with biometric-based security | `Python` `TensorFlow` | [Repo](https://github.com/ibrahimferel/final-fried-kcv,git) |
-| roBERTa Classification | Transformer-based model for toxic text classification | `Pandas` `Scikit-learn` `Transformer`| [Repo](https://github.com/ibrahimferel/toxic-cl4ssific4tion-BERT.git)|
-| Victoria Property | UI/UX design and frontend development for a modern property website| `Figma` `Next.js` | [Repo](https://github.com/ibrahimferel/victoria-property-showcase.git) |
+| Deepfake Sound Detection with Biometric Authentication | Audio deepfake detection with biometric-based security | `Python` `TensorFlow` | [Repo](https://github.com/ibrahimferel/final-fried-kcv) |
+| roBERTa Classification | Transformer-based model for toxic text classification | `Pandas` `Scikit-learn` `Transformers` | [Repo](https://github.com/ibrahimferel/toxic-cl4ssific4tion-BERT) |
+| Victoria Property | UI/UX design and frontend development for a modern property website | `Figma` `Next.js` `React` | [Repo](https://github.com/ibrahimferel/victoria-property-showcase) |
 
 ---
 
 ## 💼 Open for Freelance
 
-<div align="center">
-
 I'm available for freelance work in the following areas:
 
-🔹 Machine Learning & Predictive Modeling &nbsp;|&nbsp; 🔹 Data Analysis & Visualization
-🔹 AI Integration for Business Applications &nbsp;|&nbsp; 🔹 Automation & Scripting
+🔹 Machine Learning & Predictive Modeling  
+🔹 Data Analysis & Visualization  
+🔹 AI Integration for Business Applications  
+🔹 Automation & Scripting  
 
 📩 **Get in touch:** [ferelibrahim01@gmail.com](mailto:ferelibrahim01@gmail.com)
-
-</div>
 
 ---
 
 ## 🤝 Connect With Me
-
-<div align="center">
 
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ferelibrahim01@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ibrahimferel)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ibrahimferel)
 [![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1wzYprp0IcCcXSSppD7vOJ2L-W8v9QwoT/view?usp=sharing)
 
-</div>
-
 ---
-
-<div align="left">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,100:00B4FF&height=100&section=footer" width="100%"/>
 
 *"Turning data into decisions, one model at a time."* ⚡
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ibrahimferel&color=00B4FF&style=flat-square)
-
-</div>
