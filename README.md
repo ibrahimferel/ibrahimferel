@@ -2,12 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4FF,100:0066FF&height=200&section=header&text=Ibrahim%20Ferel&fontSize=50&fontColor=ffffff&fontAlignY=38" width="100%"/>
 
-### Data Science · AI Enthusiast · ITS Informatics
-
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
-
-</div>
-
 ---
 
 ## 👨‍💻 About Me
@@ -85,9 +79,9 @@ Things I'm actively working toward right now:
 
 | Project | Description | Tech | Link |
 |---------|-------------|------|------|
-| Deepfake Sound Detection with Biometric Authentication | Brief description of what this project does | `Python` `TensorFlow` | [Repo](link) · [Demo](link) |
-| roBERTa Classification | Brief description of what this project does | `Pandas` `Scikit-learn` | [Repo](link) · [Demo](link) |
-| Victoria Property | Brief description of what this project does | `PyTorch` `React` | [Repo](link) · [Demo](link) |
+| Deepfake Sound Detection with Biometric Authentication | Audio deepfake detection with biometric-based security | `Python` `TensorFlow` | [Repo](https://github.com/ibrahimferel/final-fried-kcv,git) |
+| roBERTa Classification | Transformer-based model for toxic text classification | `Pandas` `Scikit-learn` `Transformer`| [Repo](https://github.com/ibrahimferel/toxic-cl4ssific4tion-BERT.git)|
+| Victoria Property | UI/UX design and frontend development for a modern property website| `Figma` `Next.js` | [Repo](https://github.com/ibrahimferel/victoria-property-showcase.git) |
 
 ---
 
