@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:FF6584&height=200&section=header&text=Ibrahim%20Ferel&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20AI%20Enthusiast%20%7C%20Freelancer&descAlignY=58&descSize=18" width="100%"/>
 
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="50px"/>
 
 </div>
 
