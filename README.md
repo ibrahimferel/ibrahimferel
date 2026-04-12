@@ -85,9 +85,9 @@ Things I'm actively working toward right now:
 
 | Project | Description | Tech | Link |
 |---------|-------------|------|------|
-| 🔮 **Project Name 1** | Brief description of what this project does | `Python` `TensorFlow` | [Repo](link) · [Demo](link) |
-| 📈 **Project Name 2** | Brief description of what this project does | `Pandas` `Scikit-learn` | [Repo](link) · [Demo](link) |
-| 🤖 **Project Name 3** | Brief description of what this project does | `PyTorch` `React` | [Repo](link) · [Demo](link) |
+| Deepfake Sound Detection with Biometric Authentication | Brief description of what this project does | `Python` `TensorFlow` | [Repo](link) · [Demo](link) |
+| roBERTa Classification | Brief description of what this project does | `Pandas` `Scikit-learn` | [Repo](link) · [Demo](link) |
+| Victoria Property | Brief description of what this project does | `PyTorch` `React` | [Repo](link) · [Demo](link) |
 
 ---
 
