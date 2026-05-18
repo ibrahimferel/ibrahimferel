@@ -25,8 +25,6 @@ I enjoy turning raw data into actionable insight, building machine learning mode
 ## 🎯 Currently Pursuing
 
 Things I'm actively working toward right now:
-
-- 🧪 **Lab Assistant Candidate** — Intelligent Computing and Vision Laboratory (Komputasi Cerdas dan Visi), ITS
 - 🗂️ **Lab Assistant Candidate** — Intelligent Information Management Laboratory (Manajemen Cerdas Informasi), ITS
 
 ---
