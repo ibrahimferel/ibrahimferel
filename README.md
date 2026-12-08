@@ -1,104 +1,55 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4FF,100:0066FF&height=200&section=header&text=Ibrahim%20Ferel&fontSize=50&fontColor=ffffff&fontAlignY=38" width="100%"/>
+# Ibrahim Ferel
 
----
+Informatics Engineering student at Institut Teknologi Sepuluh Nopember (ITS), Surabaya. I work on machine learning, computer vision, and data engineering, and build web applications on the side.
 
-## 👨‍💻 About Me
+[Website](https://ibrahim-ferel.vercel.app) · [LinkedIn](https://linkedin.com/in/ibrahimferel) · [Email](mailto:ferelibrahim01@gmail.com) · [Instagram](https://instagram.com/ibrahimferel)
 
-Hi! I'm **Ibrahim Ferel**, a 2nd-year Informatics Engineering student at **Institut Teknologi Sepuluh Nopember (ITS)**, currently in my 4th semester. I'm deeply passionate about the intersection of **Data Science and Artificial Intelligence** — particularly in how AI can be applied to solve meaningful, real-world business problems.
+## Currently
 
-I enjoy turning raw data into actionable insight, building machine learning models, and exploring how intelligent systems can drive smarter decisions.
+- Data scientist and research assistant at the Intelligent Information Management Laboratory, ITS
+- Teaching assistant for Database Systems and Linear Algebra, Department of Informatics, ITS
+- Software engineering team member for ICTS ITS (International Conference on Technology and Science)
+- Studying deep learning, MLOps, and LLM applications
 
-> 💼 I'm also open to **freelance projects** — feel free to reach out!
+## Experience
 
----
+**Intelligent Information Management Laboratory, ITS** (2026 – present)
 
-## 🚀 What I Do
+- Data Scientist: built a video pipeline (patient tracking, MediaPipe BlazePose keypoints, IMU alignment) for freezing-of-gait detection in 35 Parkinson's patients. Benchmarked a kinematic-feature classifier, ST-GCN, and a re-implemented MDS-STGCN under leave-one-subject-out validation.
+- Research Assistant: reproduced a Chinese–Japanese painting classification pipeline (ResNet50, PCA, UMAP, K-Means) on 11,079 images.
+- Laboratory Administrator: maintain the lab's GPU and HPC infrastructure.
 
-- 🤖 **Machine Learning & AI** — Building intelligent models to address real business challenges
-- 📊 **Data Analysis & Visualization** — Transforming raw data into clear, actionable insights
-- 🌐 **Web Development** — Developing functional and responsive web applications
-- 💼 **Freelancing** — Available for data science, AI, and web-related projects
-- 🌱 **Currently Exploring** — Deep Learning, MLOps, and Large Language Model (LLM) Applications
+**Teaching Assistant, Informatics ITS** (2026 – present)
 
----
+- Database Systems, Linear Algebra, and Numerical Computation (previous term). Wrote SQL and DBMS lab modules used by 300+ students.
 
-## 🎯 Currently Pursuing
+**ITS TV** (2025 – 2026)
 
-Things I'm actively working toward right now:
-- 🗂️ **Lab Assistant Candidate** — Intelligent Information Management Laboratory (Manajemen Cerdas Informasi), ITS
+- Cameraman, presenter, and branding staff. An Instagram video I produced passed 4.4M views.
 
----
+**HMTC ITS, External Bureau** (2026)
 
-## 🛠️ Tech Stack
+- Led Company Visit 2026 for 60 students to Oracle Indonesia and Telkomsel in Jakarta.
 
-### Languages & Core
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## Projects
 
-### Data Science & AI
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+| Project | Description | Stack |
+|---|---|---|
+| PULSE | Customer review analytics: data pipelines, warehouse, dashboards, and NLP analysis. Final project of the MCI Laboratory learning program. | Airflow, Spark, ClickHouse, Metabase, Power BI, KeyBERT, DistilBERT |
+| [Fake67](https://github.com/ibrahimferel/final-fried-kcv) | Explainable detection of AI-generated audio from spectrograms, with Grad-CAM visualizations. Built at KCVanguard Bootcamp. | EfficientNet-B4, Grad-CAM, Python |
+| nexWAVE | Warehouse optimization platform with 17.9% lower picking distance and a 98.5% fill rate. Built for COMPFEST, Universitas Indonesia. | Next.js, TypeScript, FastAPI, Supabase |
+| [Victoria Property](https://github.com/ibrahimferel/victoria-property-showcase) | Property marketplace with separate experiences for public users, customers, and administrators. | Next.js, React, TypeScript, Supabase, Figma |
+| [Toxic Text Classification](https://github.com/ibrahimferel/toxic-cl4ssific4tion-BERT) | Transformer-based classifier for toxic text. | RoBERTa, Transformers, Scikit-learn |
 
-### Tools & Platforms
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+## Tech stack
 
----
+**Languages:** Python, TypeScript, JavaScript, SQL, HTML/CSS
+**ML and data:** PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, MediaPipe
+**Data engineering:** Apache Airflow, Spark, ClickHouse, Metabase, Power BI
+**Web:** React, Next.js, Node.js, FastAPI, Supabase
+**Tools:** Git, Figma
 
-## 📊 GitHub Stats
+## Contact
 
-<img src="https://github-readme-stats.vercel.app/api?username=ibrahimferel&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4FF&icon_color=0066FF" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ibrahimferel&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00B4FF" height="165"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ibrahimferel&theme=tokyonight&hide_border=true&background=0D1117&ring=00B4FF&fire=0066FF&currStreakLabel=0066FF" width="49%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ibrahimferel&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00B4FF&line=0066FF&point=00B4FF" width="100%"/>
-
----
-
-## 🎯 Featured Projects
-
-| Project | Description | Tech | Link |
-|---------|-------------|------|------|
-| Deepfake Sound Detection with Biometric Authentication | Audio deepfake detection with biometric-based security | `Python` `TensorFlow` | [Repo](https://github.com/ibrahimferel/final-fried-kcv) |
-| roBERTa Classification | Transformer-based model for toxic text classification | `Pandas` `Scikit-learn` `Transformers` | [Repo](https://github.com/ibrahimferel/toxic-cl4ssific4tion-BERT) |
-| Victoria Property | UI/UX design and frontend development for a modern property website | `Figma` `Next.js` `React` | [Repo](https://github.com/ibrahimferel/victoria-property-showcase) |
-
----
-
-## 💼 Open for Freelance
-
-I'm available for freelance work in the following areas:
-
-🔹 Machine Learning & Predictive Modeling  
-🔹 Data Analysis & Visualization  
-🔹 AI Integration for Business Applications  
-🔹 Automation & Scripting  
-
-📩 **Get in touch:** [ferelibrahim01@gmail.com](mailto:ferelibrahim01@gmail.com)
-
----
-
-## 🤝 Connect With Me
-
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ferelibrahim01@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ibrahimferel)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ibrahimferel)
-[![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1wzYprp0IcCcXSSppD7vOJ2L-W8v9QwoT/view?usp=sharing)
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,100:00B4FF&height=100&section=footer" width="100%"/>
-
-*"Turning data into decisions, one model at a time."* ⚡
-
-![Profile Views](https://komarev.com/ghpvc/?username=ibrahimferel&color=00B4FF&style=flat-square)
+Open to freelance work in machine learning, data analysis, and web development.
+Reach me at [ferelibrahim01@gmail.com](mailto:ferelibrahim01@gmail.com).
